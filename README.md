@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project simulates a real-world retail analytics workflow. Starting from raw transactional data, it covers **data cleaning**, **transformation**, and **15 business analysis queries** — the kind of questions a Sales Manager or Business Analyst would actually ask.
 
@@ -16,7 +16,7 @@ The analysis spans customer behavior, profitability, shipping efficiency, season
 
 ---
 
-## 🗂️ Dataset Description
+## Dataset Description
 
 Two tables form the core of this project:
 
@@ -45,7 +45,7 @@ A custom date dimension table containing Year, Quarter, Month, Week, and Day-lev
 
 ---
 
-## 🛠️ Data Cleaning & Preparation
+## Data Cleaning & Preparation
 
 Before any analysis, the raw data was cleaned and structured:
 
@@ -56,9 +56,9 @@ Before any analysis, the raw data was cleaned and structured:
 
 ---
 
-## 📊 Business Questions Answered
+## Business Questions Answered
 
-### 📈 Growth & Trends
+### Growth & Trends
 
 | #   | Analysis                                 | Technique Used                           |
 | --- | ---------------------------------------- | ---------------------------------------- |
@@ -66,14 +66,14 @@ Before any analysis, the raw data was cleaned and structured:
 | 2   | **Month-over-Month (MoM) Growth %**      | `LAG()` Window Function, CTE             |
 | 3   | **30-Day Moving Average Sales**          | `AVG() OVER()` with sliding window frame |
 
-### 🗓️ Seasonality
+### Seasonality
 
 | #   | Analysis                                            | Technique Used             |
 | --- | --------------------------------------------------- | -------------------------- |
 | 4   | **Weekend Effect** — Sales & Returns by Day of Week | `CASE`, `JOIN`, `GROUP BY` |
 | 5   | **Best Quarter by Year**                            | `GROUP BY` Year + Quarter  |
 
-### 💸 Profitability & Loss
+### Profitability & Loss
 
 | #   | Analysis                                          | Technique Used                             |
 | --- | ------------------------------------------------- | ------------------------------------------ |
@@ -81,7 +81,7 @@ Before any analysis, the raw data was cleaned and structured:
 | 7   | **Top 10 Loss-Making Customers**                  | `HAVING`, `ORDER BY`, `LIMIT`              |
 | 8   | **Most Profitable City-State Routes**             | `HAVING` filter on order count             |
 
-### 🚚 Shipping & Returns
+### Shipping & Returns
 
 | #   | Analysis                                | Technique Used                       |
 | --- | --------------------------------------- | ------------------------------------ |
@@ -89,7 +89,7 @@ Before any analysis, the raw data was cleaned and structured:
 | 10  | **Late Delivery Impact on Return Rate** | CTE, `CASE`, conditional aggregation |
 | 11  | **Return Rate by Region**               | `CASE WHEN`, percentage calculation  |
 
-### 👤 Customer Analytics
+### Customer Analytics
 
 | #   | Analysis                             | Technique Used                                 |
 | --- | ------------------------------------ | ---------------------------------------------- |
@@ -100,18 +100,18 @@ Before any analysis, the raw data was cleaned and structured:
 
 ---
 
-## 💡 Key Insights
+## Key Insights
 
-- 📉 **Certain sub-categories have high discount rates but negative profits** — a clear sign of a discount trap eroding margins.
-- 🔄 **One region consistently shows the highest return rate**, pointing to a potential logistics or product-fit issue.
-- 🏆 **~20% of customers drive ~80% of revenue**, validating the Pareto Principle in this dataset.
-- 🚢 **Late deliveries (>3 days) correlate with a significantly higher return rate** compared to on-time deliveries.
-- 📆 **Certain quarters and months spike in sales**, suggesting seasonality that can be leveraged for inventory planning.
-- ⚠️ **Several customers generate negative profit** despite high sales volume — a priority segment for re-evaluation.
+-  **Certain sub-categories have high discount rates but negative profits** — a clear sign of a discount trap eroding margins.
+- **One region consistently shows the highest return rate**, pointing to a potential logistics or product-fit issue.
+- **~20% of customers drive ~80% of revenue**, validating the Pareto Principle in this dataset.
+- **Late deliveries (>3 days) correlate with a significantly higher return rate** compared to on-time deliveries.
+- **Certain quarters and months spike in sales**, suggesting seasonality that can be leveraged for inventory planning.
+- **Several customers generate negative profit** despite high sales volume — a priority segment for re-evaluation.
 
 ---
 
-## 🧰 SQL Concepts & Techniques Used
+## SQL Concepts & Techniques Used
 
 ```
 ✅ Joins (INNER JOIN)           ✅ CTEs (WITH clause)
@@ -125,10 +125,10 @@ Before any analysis, the raw data was cleaned and structured:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-📦 retail-sales-sql-analysis
+retail-sales-sql-analysis
  ┣ 📄 README.md
  ┣ 📄 Sales_analysis.sql       ← All queries (cleaning + analysis)
  ┣ 📄 sales.csv                ← Raw sales transaction data
@@ -147,12 +147,12 @@ Before any analysis, the raw data was cleaned and structured:
 
 ---
 
-## 🙋‍♂️ About Me
+## About Me
 
 I'm an Jr.Data Analyst with a passion for turning raw data into business decisions.  
 This project reflects my ability to work with real-world messy datasets and answer meaningful business questions using SQL.
 
-📫 Connect with me on [Email: princesaini2681@gmail.com ](#) · www.linkedin.com/in/ankit-saini-6aaba781
+Connect with me on [Email: princesaini2681@gmail.com ](#) · www.linkedin.com/in/ankit-saini-6aaba781
 
 [Portfolio](#)
 
