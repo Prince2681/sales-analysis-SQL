@@ -1,4 +1,4 @@
-# #🛒 Retail Sales Analysis — SQL Project********
+# # Retail Sales Analysis — SQL Project********
 
 
 
@@ -114,13 +114,13 @@ Before any analysis, the raw data was cleaned and structured:
 ## SQL Concepts & Techniques Used
 
 ```
-✅ Joins (INNER JOIN)           ✅ CTEs (WITH clause)
-✅ Window Functions             ✅ LAG() for period comparison
-✅ CASE WHEN logic              ✅ Conditional Aggregation
-✅ DATEDIFF()                   ✅ STR_TO_DATE()
-✅ Subqueries                   ✅ HAVING clause filtering
-✅ Running Totals               ✅ 30-Day Moving Average
-✅ Data Type Modification       ✅ NULL Auditing
+Joins (INNER JOIN)           CTEs (WITH clause)
+Window Functions             LAG() for period comparison
+CASE WHEN logic              Conditional Aggregation
+DATEDIFF()                   STR_TO_DATE()
+Subqueries                   HAVING clause filtering
+Running Totals               30-Day Moving Average
+Data Type Modification       NULL Auditing
 ```
 
 ---
@@ -129,10 +129,10 @@ Before any analysis, the raw data was cleaned and structured:
 
 ```
 retail-sales-sql-analysis
- ┣ 📄 README.md
- ┣ 📄 Sales_analysis.sql       ← All queries (cleaning + analysis)
- ┣ 📄 sales.csv                ← Raw sales transaction data
- ┗ 📄 calender_file.csv        ← Date dimension table
+ ┣ README.md
+ ┣ Sales_analysis.sql       ← All queries (cleaning + analysis)
+ ┣ sales.csv                ← Raw sales transaction data
+ ┗ calender_file.csv        ← Date dimension table
 ```
 
 ---
