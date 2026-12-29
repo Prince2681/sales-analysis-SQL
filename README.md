@@ -1,4 +1,4 @@
-# # Retail Sales Analysis — SQL Project********
+# # Retail Sales Analysis — SQL Project 
 
 
 
@@ -158,7 +158,7 @@ Connect with me on [Email: princesaini2681@gmail.com ](#) · www.linkedin.com/in
 
 ---
 
-*If you found this project useful, please consider giving it a ⭐*
+*If you found this project useful, please consider giving it a *
 
 
 
